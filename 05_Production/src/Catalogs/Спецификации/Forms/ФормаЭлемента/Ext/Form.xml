@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.22">
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="7">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="8"/>
+			<ChildItems>
+				<InputField name="Владелец" id="1">
+					<DataPath>Объект.Owner</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Изделие</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ВладелецКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Код" id="4">
+					<DataPath>Объект.Code</DataPath>
+					<ContextMenu name="КодКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Наименование" id="9">
+			<DataPath>Объект.Description</DataPath>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="10"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="11"/>
+		</InputField>
+		<InputField name="КоличествоВыпуска" id="12">
+			<DataPath>Объект.КоличествоВыпуска</DataPath>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>На сколько изделий заданы нормы состава (например, 2 - норма на пару фасадов).</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Width>10</Width>
+			<ContextMenu name="КоличествоВыпускаКонтекстноеМеню" id="13"/>
+			<ExtendedTooltip name="КоличествоВыпускаРасширеннаяПодсказка" id="14"/>
+		</InputField>
+		<Table name="Состав" id="27">
+			<DataPath>Объект.Состав</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СоставКонтекстноеМеню" id="28"/>
+			<AutoCommandBar name="СоставКоманднаяПанель" id="29"/>
+			<ExtendedTooltip name="СоставРасширеннаяПодсказка" id="30"/>
+			<SearchStringAddition name="СоставСтрокаПоиска" id="38">
+				<AdditionSource>
+					<Item>Состав</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СоставСтрокаПоискаКонтекстноеМеню" id="39"/>
+				<ExtendedTooltip name="СоставСтрокаПоискаРасширеннаяПодсказка" id="40"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СоставСостояниеПросмотра" id="41">
+				<AdditionSource>
+					<Item>Состав</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СоставСостояниеПросмотраКонтекстноеМеню" id="42"/>
+				<ExtendedTooltip name="СоставСостояниеПросмотраРасширеннаяПодсказка" id="43"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СоставУправлениеПоиском" id="44">
+				<AdditionSource>
+					<Item>Состав</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СоставУправлениеПоискомКонтекстноеМеню" id="45"/>
+				<ExtendedTooltip name="СоставУправлениеПоискомРасширеннаяПодсказка" id="46"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="СоставНомерСтроки" id="15">
+					<DataPath>Объект.Состав.LineNumber</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>N</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="СоставНомерСтрокиКонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="СоставНомерСтрокиРасширеннаяПодсказка" id="17"/>
+				</InputField>
+				<InputField name="СоставНоменклатура" id="18">
+					<DataPath>Объект.Состав.Номенклатура</DataPath>
+					<ContextMenu name="СоставНоменклатураКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="СоставНоменклатураРасширеннаяПодсказка" id="20"/>
+				</InputField>
+				<InputField name="СоставКоличество" id="21">
+					<DataPath>Объект.Состав.Количество</DataPath>
+					<ContextMenu name="СоставКоличествоКонтекстноеМеню" id="22"/>
+					<ExtendedTooltip name="СоставКоличествоРасширеннаяПодсказка" id="23"/>
+				</InputField>
+				<InputField name="СоставПроцентОтходов" id="24">
+					<DataPath>Объект.Состав.ПроцентОтходов</DataPath>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Технологические отходы сверх нормы, % от нормы.</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ContextMenu name="СоставПроцентОтходовКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="СоставПроцентОтходовРасширеннаяПодсказка" id="26"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Комментарий" id="31">
+			<DataPath>Объект.Комментарий</DataPath>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="33"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.Спецификации</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

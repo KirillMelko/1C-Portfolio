@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.22">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаПараметры" id="8">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПараметрыРасширеннаяПодсказка" id="9"/>
+			<ChildItems>
+				<InputField name="ДатаЦен" id="1">
+					<DataPath>Объект.ДатаЦен</DataPath>
+					<ContextMenu name="ДатаЦенКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="ДатаЦенРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<Button name="ПрочитатьФайл" id="4">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ПрочитатьФайл</CommandName>
+					<ExtendedTooltip name="ПрочитатьФайлРасширеннаяПодсказка" id="5"/>
+				</Button>
+				<Button name="ЗаписатьЦены" id="6">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ЗаписатьЦены</CommandName>
+					<ExtendedTooltip name="ЗаписатьЦеныРасширеннаяПодсказка" id="7"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Товары" id="22">
+			<DataPath>Объект.Товары</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТоварыКонтекстноеМеню" id="23"/>
+			<AutoCommandBar name="ТоварыКоманднаяПанель" id="24"/>
+			<ExtendedTooltip name="ТоварыРасширеннаяПодсказка" id="25"/>
+			<SearchStringAddition name="ТоварыСтрокаПоиска" id="27">
+				<AdditionSource>
+					<Item>Товары</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыСтрокаПоискаКонтекстноеМеню" id="28"/>
+				<ExtendedTooltip name="ТоварыСтрокаПоискаРасширеннаяПодсказка" id="29"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТоварыСостояниеПросмотра" id="30">
+				<AdditionSource>
+					<Item>Товары</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыСостояниеПросмотраКонтекстноеМеню" id="31"/>
+				<ExtendedTooltip name="ТоварыСостояниеПросмотраРасширеннаяПодсказка" id="32"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТоварыУправлениеПоиском" id="33">
+				<AdditionSource>
+					<Item>Товары</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыУправлениеПоискомКонтекстноеМеню" id="34"/>
+				<ExtendedTooltip name="ТоварыУправлениеПоискомРасширеннаяПодсказка" id="35"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТоварыАртикул" id="10">
+					<DataPath>Объект.Товары.Артикул</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ТоварыАртикулКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ТоварыАртикулРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="ТоварыНаименование" id="13">
+					<DataPath>Объект.Товары.Наименование</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ТоварыНаименованиеКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ТоварыНаименованиеРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="ТоварыНоменклатура" id="16">
+					<DataPath>Объект.Товары.Номенклатура</DataPath>
+					<ContextMenu name="ТоварыНоменклатураКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ТоварыНоменклатураРасширеннаяПодсказка" id="18"/>
+				</InputField>
+				<InputField name="ТоварыЦена" id="19">
+					<DataPath>Объект.Товары.Цена</DataPath>
+					<ContextMenu name="ТоварыЦенаКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="ТоварыЦенаРасширеннаяПодсказка" id="21"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ЗагрузкаПрайса</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПрочитатьФайл" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прочитать файл...</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ПрочитатьФайл</Action>
+		</Command>
+		<Command name="ЗаписатьЦены" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать цены</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ЗаписатьЦены</Action>
+		</Command>
+	</Commands>
+</Form>

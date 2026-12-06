@@ -1,0 +1,6 @@
+# Выгрузка метаданных в XML не считается кодом в статистике языков GitHub
+*.xml linguist-generated=true
+*.bsl linguist-language=1C-Enterprise
+*.bsl text eol=crlf
+*.cf  binary
+*.dt  binary

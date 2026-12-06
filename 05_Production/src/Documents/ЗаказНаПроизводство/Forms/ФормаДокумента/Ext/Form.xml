@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.22">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="7">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="8"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаВыпуск" id="15">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаВыпускРасширеннаяПодсказка" id="16"/>
+			<ChildItems>
+				<InputField name="Цех" id="9">
+					<DataPath>Объект.Цех</DataPath>
+					<ContextMenu name="ЦехКонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="ЦехРасширеннаяПодсказка" id="11"/>
+				</InputField>
+				<InputField name="ДатаВыпуска" id="12">
+					<DataPath>Объект.ДатаВыпуска</DataPath>
+					<ContextMenu name="ДатаВыпускаКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="ДатаВыпускаРасширеннаяПодсказка" id="14"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Продукция" id="26">
+			<DataPath>Объект.Продукция</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ПродукцияКонтекстноеМеню" id="27"/>
+			<AutoCommandBar name="ПродукцияКоманднаяПанель" id="28"/>
+			<ExtendedTooltip name="ПродукцияРасширеннаяПодсказка" id="29"/>
+			<SearchStringAddition name="ПродукцияСтрокаПоиска" id="37">
+				<AdditionSource>
+					<Item>Продукция</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПродукцияСтрокаПоискаКонтекстноеМеню" id="38"/>
+				<ExtendedTooltip name="ПродукцияСтрокаПоискаРасширеннаяПодсказка" id="39"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПродукцияСостояниеПросмотра" id="40">
+				<AdditionSource>
+					<Item>Продукция</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПродукцияСостояниеПросмотраКонтекстноеМеню" id="41"/>
+				<ExtendedTooltip name="ПродукцияСостояниеПросмотраРасширеннаяПодсказка" id="42"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПродукцияУправлениеПоиском" id="43">
+				<AdditionSource>
+					<Item>Продукция</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПродукцияУправлениеПоискомКонтекстноеМеню" id="44"/>
+				<ExtendedTooltip name="ПродукцияУправлениеПоискомРасширеннаяПодсказка" id="45"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ПродукцияНомерСтроки" id="17">
+					<DataPath>Объект.Продукция.LineNumber</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>N</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПродукцияНомерСтрокиКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ПродукцияНомерСтрокиРасширеннаяПодсказка" id="19"/>
+				</InputField>
+				<InputField name="ПродукцияНоменклатура" id="20">
+					<DataPath>Объект.Продукция.Номенклатура</DataPath>
+					<ContextMenu name="ПродукцияНоменклатураКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ПродукцияНоменклатураРасширеннаяПодсказка" id="22"/>
+				</InputField>
+				<InputField name="ПродукцияКоличество" id="23">
+					<DataPath>Объект.Продукция.Количество</DataPath>
+					<ContextMenu name="ПродукцияКоличествоКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ПродукцияКоличествоРасширеннаяПодсказка" id="25"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Комментарий" id="30">
+			<DataPath>Объект.Комментарий</DataPath>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="31"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="32"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ЗаказНаПроизводство</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

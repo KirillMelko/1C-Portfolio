@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.22">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаОтбор" id="6">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОтборРасширеннаяПодсказка" id="7"/>
+			<ChildItems>
+				<InputField name="ДатаПо" id="1">
+					<DataPath>Объект.ДатаПо</DataPath>
+					<ContextMenu name="ДатаПоКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="ДатаПоРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<Button name="Рассчитать" id="4">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Рассчитать</CommandName>
+					<ExtendedTooltip name="РассчитатьРасширеннаяПодсказка" id="5"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Потребность" id="26">
+			<ReadOnly>true</ReadOnly>
+			<ChangeRowSet>false</ChangeRowSet>
+			<ChangeRowOrder>false</ChangeRowOrder>
+			<DataPath>Объект.Потребность</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ПотребностьКонтекстноеМеню" id="27"/>
+			<AutoCommandBar name="ПотребностьКоманднаяПанель" id="28"/>
+			<ExtendedTooltip name="ПотребностьРасширеннаяПодсказка" id="29"/>
+			<SearchStringAddition name="ПотребностьСтрокаПоиска" id="31">
+				<AdditionSource>
+					<Item>Потребность</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПотребностьСтрокаПоискаКонтекстноеМеню" id="32"/>
+				<ExtendedTooltip name="ПотребностьСтрокаПоискаРасширеннаяПодсказка" id="33"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПотребностьСостояниеПросмотра" id="34">
+				<AdditionSource>
+					<Item>Потребность</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПотребностьСостояниеПросмотраКонтекстноеМеню" id="35"/>
+				<ExtendedTooltip name="ПотребностьСостояниеПросмотраРасширеннаяПодсказка" id="36"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПотребностьУправлениеПоиском" id="37">
+				<AdditionSource>
+					<Item>Потребность</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПотребностьУправлениеПоискомКонтекстноеМеню" id="38"/>
+				<ExtendedTooltip name="ПотребностьУправлениеПоискомРасширеннаяПодсказка" id="39"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ПотребностьНоменклатура" id="8">
+					<DataPath>Объект.Потребность.Номенклатура</DataPath>
+					<ContextMenu name="ПотребностьНоменклатураКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="ПотребностьНоменклатураРасширеннаяПодсказка" id="10"/>
+				</InputField>
+				<InputField name="ПотребностьВидНоменклатуры" id="11">
+					<DataPath>Объект.Потребность.ВидНоменклатуры</DataPath>
+					<ContextMenu name="ПотребностьВидНоменклатурыКонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="ПотребностьВидНоменклатурыРасширеннаяПодсказка" id="13"/>
+				</InputField>
+				<InputField name="ПотребностьЕдиницаИзмерения" id="14">
+					<DataPath>Объект.Потребность.ЕдиницаИзмерения</DataPath>
+					<ContextMenu name="ПотребностьЕдиницаИзмеренияКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="ПотребностьЕдиницаИзмеренияРасширеннаяПодсказка" id="16"/>
+				</InputField>
+				<InputField name="ПотребностьПотребность" id="17">
+					<DataPath>Объект.Потребность.Потребность</DataPath>
+					<ContextMenu name="ПотребностьПотребностьКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ПотребностьПотребностьРасширеннаяПодсказка" id="19"/>
+				</InputField>
+				<InputField name="ПотребностьОстаток" id="20">
+					<DataPath>Объект.Потребность.Остаток</DataPath>
+					<ContextMenu name="ПотребностьОстатокКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ПотребностьОстатокРасширеннаяПодсказка" id="22"/>
+				</InputField>
+				<InputField name="ПотребностьДефицит" id="23">
+					<DataPath>Объект.Потребность.Дефицит</DataPath>
+					<ContextMenu name="ПотребностьДефицитКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ПотребностьДефицитРасширеннаяПодсказка" id="25"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ПотребностьВМатериалах</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Рассчитать" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассчитать</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Рассчитать</Action>
+		</Command>
+	</Commands>
+</Form>

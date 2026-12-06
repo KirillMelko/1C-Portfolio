@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.22">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.ЗаказыНаПроизводство" id="bc99fca2-5c5a-511f-8a1d-537e1cc29682" configVersion="cf1abfbab7fe331cd2390b2e4ff0d274e7216b58">
+			<Metadata name="AccumulationRegister.ЗаказыНаПроизводство.Dimension.Номенклатура" id="a1a0b524-b61d-5b51-9729-763c06292904"/>
+			<Metadata name="AccumulationRegister.ЗаказыНаПроизводство.Resource.Количество" id="b5496bf0-041b-534d-994d-71d449eb88bb"/>
+			<Metadata name="AccumulationRegister.ЗаказыНаПроизводство.Dimension.ЗаказНаПроизводство" id="f2f47279-f9a2-53e8-b57d-1ed2ffec88c4"/>
+		</Metadata>
+		<Metadata name="AccumulationRegister.ЗапасыПродукции" id="768f2dab-d6e4-5c95-b7b4-2bb5c5815aa7" configVersion="74b80ba43e13b5fdd069944b09145449e2a545e5">
+			<Metadata name="AccumulationRegister.ЗапасыПродукции.Resource.Количество" id="6615c38d-a300-52df-a277-482e97f13d0d"/>
+			<Metadata name="AccumulationRegister.ЗапасыПродукции.Dimension.Номенклатура" id="d197c10e-6797-5524-8535-e5159ff509d6"/>
+			<Metadata name="AccumulationRegister.ЗапасыПродукции.Dimension.Склад" id="d4ce4029-d9ff-5bc8-ba0e-365734a331e5"/>
+			<Metadata name="AccumulationRegister.ЗапасыПродукции.Resource.Сумма" id="fa916a9c-74c0-55fb-a07d-9248ed068cef"/>
+		</Metadata>
+		<Metadata name="AccumulationRegister.ОстаткиМатериалов" id="400aa521-227f-5186-a7aa-d4a36d69ac1e" configVersion="5fb98195a98f4a29fa14f58b32730e4effd6e5e1">
+			<Metadata name="AccumulationRegister.ОстаткиМатериалов.Resource.Сумма" id="0e25ffa9-9823-5455-b4fe-3b8a52a9a376"/>
+			<Metadata name="AccumulationRegister.ОстаткиМатериалов.Dimension.Номенклатура" id="0eacff92-a91d-5565-afe7-4b2fc5d42e54"/>
+			<Metadata name="AccumulationRegister.ОстаткиМатериалов.Dimension.Склад" id="356633d2-b913-51d8-8ea1-f99209b1ea87"/>
+			<Metadata name="AccumulationRegister.ОстаткиМатериалов.Resource.Количество" id="f18e4838-2f9a-5ff1-8fb9-9b8797802077"/>
+		</Metadata>
+		<Metadata name="AccumulationRegister.СебестоимостьВыпуска" id="3fc97deb-dfb6-5fe8-85de-7bf8bb142e0d" configVersion="e6962ab5c998ae879855ce64312915d6f406420f">
+			<Metadata name="AccumulationRegister.СебестоимостьВыпуска.Resource.КоличествоПоНорме" id="039ffa11-17c1-555a-a5ff-65f7a4a69cf4"/>
+			<Metadata name="AccumulationRegister.СебестоимостьВыпуска.Resource.Сумма" id="1179801c-568c-5dc3-822e-e2b525b23b40"/>
+			<Metadata name="AccumulationRegister.СебестоимостьВыпуска.Resource.СуммаПоНорме" id="32e3ff9d-ed79-5d23-863b-be3c7cef36b4"/>
+			<Metadata name="AccumulationRegister.СебестоимостьВыпуска.Dimension.Номенклатура" id="4d89e706-10d5-5627-90f6-a0a9e6e9c171"/>
+			<Metadata name="AccumulationRegister.СебестоимостьВыпуска.Dimension.Продукция" id="4fca35c4-b1f3-53dd-b07b-fa8851b8cd71"/>
+			<Metadata name="AccumulationRegister.СебестоимостьВыпуска.Resource.Количество" id="52b24d62-33d2-58ae-b25c-f0c72ef23212"/>
+			<Metadata name="AccumulationRegister.СебестоимостьВыпуска.Dimension.Цех" id="dea77a66-d6db-554b-a3dc-f48aefb89354"/>
+		</Metadata>
+		<Metadata name="Catalog.ЕдиницыИзмерения" id="dabcca9a-f250-55cf-988a-445bcf20673f" configVersion="a2685db9b521acb96fe8494815166450b9b4e2d7">
+			<Metadata name="Catalog.ЕдиницыИзмерения.Attribute.ПолноеНаименование" id="2a9df9c1-c098-56c7-9a40-84c4cf78e68e"/>
+		</Metadata>
+		<Metadata name="Catalog.Номенклатура" id="0106168e-a255-5f7b-a231-0a2da5ab12d4" configVersion="3bf6433c9c2404d8e8d716c5d699e8db3ff2c64b">
+			<Metadata name="Catalog.Номенклатура.Attribute.ЕдиницаИзмерения" id="074750a0-6b3d-5120-8069-721815d835e4"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.Артикул" id="1a31d21f-8bf8-5d05-87c6-28b2db35daf7"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.ОсновнаяСпецификация" id="a04053a0-df98-5b77-8757-25257216f1d5"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.ВидНоменклатуры" id="cd32e752-9450-5733-b735-6586eda49bad"/>
+		</Metadata>
+		<Metadata name="Catalog.Номенклатура.ObjectModule" id="0106168e-a255-5f7b-a231-0a2da5ab12d4.0" configVersion="6ed23b28252c026db20504991ce0ee6240b9fb42"/>
+		<Metadata name="Catalog.Склады" id="d843dfd5-8700-5a32-bbb7-ec204ed6401a" configVersion="6b1d587e923feacb35637e63c6d82b28f1fcc72d"/>
+		<Metadata name="Catalog.Спецификации" id="1cee9344-e4a7-5a12-8058-8c5297d1019d" configVersion="a58b7963169bd92978400a857c301ce8bca8af52">
+			<Metadata name="Catalog.Спецификации.Attribute.Комментарий" id="187c68cf-1204-53b3-9801-ed345c7df90b"/>
+			<Metadata name="Catalog.Спецификации.TabularSection.Состав.Attribute.Номенклатура" id="25d8e609-2592-5be3-808a-b1283952c934"/>
+			<Metadata name="Catalog.Спецификации.Attribute.КоличествоВыпуска" id="53dd44a7-a6c1-5178-8191-43bf7f0fcee9"/>
+			<Metadata name="Catalog.Спецификации.TabularSection.Состав.Attribute.ПроцентОтходов" id="87ac6f08-f463-5faa-8e50-cce3285348d6"/>
+			<Metadata name="Catalog.Спецификации.TabularSection.Состав.Attribute.Количество" id="ae208cb0-fc88-5a1c-8898-8cad9f8134e4"/>
+			<Metadata name="Catalog.Спецификации.TabularSection.Состав" id="af8ec8c6-45fc-52fd-9d05-5dbb3e28daf8"/>
+		</Metadata>
+		<Metadata name="Catalog.Спецификации.Form.ФормаЭлемента" id="d4ab1b0f-c4ef-5879-9bd1-363e41a99934" configVersion="865740f4f497abc284afdd95009f29e579642e04"/>
+		<Metadata name="Catalog.Спецификации.Form.ФормаЭлемента.Form" id="d4ab1b0f-c4ef-5879-9bd1-363e41a99934.0" configVersion="ee0e5ddd0cf5b6c5b4a21ccd11cc266906c9e529"/>
+		<Metadata name="Catalog.Спецификации.ObjectModule" id="1cee9344-e4a7-5a12-8058-8c5297d1019d.0" configVersion="c7a26708b04760455c0f0fb4d9e737840919b571"/>
+		<Metadata name="Catalog.Цеха" id="f0ff80b8-5c34-53c9-a502-eeae97b8f8d4" configVersion="f30a4639169ccd5769245a31484b55b662cd794f">
+			<Metadata name="Catalog.Цеха.Attribute.КладоваяЦеха" id="0f8c090b-0478-50b1-b3f0-4f71f1beded1"/>
+		</Metadata>
+		<Metadata name="CommonModule.ПроизводствоКлиентСервер" id="e1d0ba86-aaf4-588a-b0bd-c4cfa5cb8d3a" configVersion="e4aa3613a46a40f7a45746ce1792df69fc30682c"/>
+		<Metadata name="CommonModule.ПроизводствоКлиентСервер.Module" id="e1d0ba86-aaf4-588a-b0bd-c4cfa5cb8d3a.0" configVersion="57552ff1cd27d2ba0b99d929116e6e4a27add75a"/>
+		<Metadata name="CommonModule.ПроизводствоСервер" id="3fcd125a-e8f1-5e5b-9f92-9c0e4e3efb38" configVersion="e314b90cb1fe0a451827d17d9cf28dc0e9188dc6"/>
+		<Metadata name="CommonModule.ПроизводствоСервер.Module" id="3fcd125a-e8f1-5e5b-9f92-9c0e4e3efb38.0" configVersion="f645fa33c8ac8c77b212c16c1be70ea1abd1ab47"/>
+		<Metadata name="Configuration.МебельноеПроизводство" id="ae68a560-1436-4ac3-b798-8eda689c880b" configVersion="99a4a04fcbb0bf4847336be785bc0f999fe5963f"/>
+		<Metadata name="DataProcessor.ПотребностьВМатериалах" id="26fc64e8-2c66-5c8f-8d31-482d86388ec3" configVersion="001ad5b5a0a3e876c437442fdd91058df1f81a4e">
+			<Metadata name="DataProcessor.ПотребностьВМатериалах.TabularSection.Потребность.Attribute.Дефицит" id="2b7fcc57-1a59-544d-add2-a771a5108e94"/>
+			<Metadata name="DataProcessor.ПотребностьВМатериалах.TabularSection.Потребность.Attribute.ВидНоменклатуры" id="359caf1a-3cd3-58d3-8333-faa1a42fff40"/>
+			<Metadata name="DataProcessor.ПотребностьВМатериалах.TabularSection.Потребность" id="76978900-3252-5bcc-b30e-77c6c1d6c430"/>
+			<Metadata name="DataProcessor.ПотребностьВМатериалах.Attribute.ДатаПо" id="82ba5c1d-d5ff-5272-a625-8f0cd60917e3"/>
+			<Metadata name="DataProcessor.ПотребностьВМатериалах.TabularSection.Потребность.Attribute.ЕдиницаИзмерения" id="8640454d-1df2-5403-a66a-47bc7410357e"/>
+			<Metadata name="DataProcessor.ПотребностьВМатериалах.TabularSection.Потребность.Attribute.Номенклатура" id="866108f5-4c57-584b-9f65-ff0462a5c239"/>
+			<Metadata name="DataProcessor.ПотребностьВМатериалах.TabularSection.Потребность.Attribute.Потребность" id="b4e83115-1f31-50b0-bdb7-42d3415fdf48"/>
+			<Metadata name="DataProcessor.ПотребностьВМатериалах.TabularSection.Потребность.Attribute.Остаток" id="d1ff0e4c-6591-533d-9300-ad67978c92b9"/>
+		</Metadata>
+		<Metadata name="DataProcessor.ПотребностьВМатериалах.Form.Форма" id="da95fc53-5fab-535a-bbd5-99e3e7079865" configVersion="589e7b7f967cb5015408e1ab5e8bb4adab72d2ff"/>
+		<Metadata name="DataProcessor.ПотребностьВМатериалах.Form.Форма.Form" id="da95fc53-5fab-535a-bbd5-99e3e7079865.0" configVersion="d4248c89ee56628682b98832240806a81585ca65"/>
+		<Metadata name="DataProcessor.ПотребностьВМатериалах.ObjectModule" id="26fc64e8-2c66-5c8f-8d31-482d86388ec3.0" configVersion="b504f381ba66ccbc2f20490c912ed35616652fba"/>
+		<Metadata name="Document.ВыпускПродукции" id="963cc187-95b4-5a8b-9d8d-d068ed2022e1" configVersion="307515dd36409d165f9f53cfa631dd83fa9d729f">
+			<Metadata name="Document.ВыпускПродукции.Attribute.Цех" id="2f0e50b9-45e6-5806-b727-334589a629df"/>
+			<Metadata name="Document.ВыпускПродукции.Attribute.Спецификация" id="3a471fce-493c-58bb-aaed-c1160d22c3bb"/>
+			<Metadata name="Document.ВыпускПродукции.Attribute.СкладВыпуска" id="4a1f0c6d-3c0c-5315-83a5-d793c3645746"/>
+			<Metadata name="Document.ВыпускПродукции.Attribute.Комментарий" id="6cce511d-f897-5c6e-a83e-32ae41c76483"/>
+			<Metadata name="Document.ВыпускПродукции.TabularSection.Материалы.Attribute.Количество" id="72c34534-57f5-5698-8585-f382d1b5f8d0"/>
+			<Metadata name="Document.ВыпускПродукции.Attribute.ЗаказНаПроизводство" id="85ba8c99-2b3a-56f7-bec1-857711d8ee51"/>
+			<Metadata name="Document.ВыпускПродукции.Attribute.Продукция" id="85be629b-dd6d-527e-a52a-05c35652a016"/>
+			<Metadata name="Document.ВыпускПродукции.Attribute.Количество" id="9148911b-8c5a-5a8a-b394-d4c4d13f793a"/>
+			<Metadata name="Document.ВыпускПродукции.TabularSection.Материалы" id="94eefc8d-56cd-537e-b36c-377fa4c96f10"/>
+			<Metadata name="Document.ВыпускПродукции.TabularSection.Материалы.Attribute.Номенклатура" id="9af70d55-3df7-5851-b2fa-5954a9caea77"/>
+			<Metadata name="Document.ВыпускПродукции.Attribute.КоличествоНорм" id="be3f02c8-8e3d-531e-917d-96f2f59cfe73"/>
+			<Metadata name="Document.ВыпускПродукции.TabularSection.Материалы.Attribute.КоличествоПоНорме" id="c5347128-e01d-54fe-b4fb-601c4e1e7eba"/>
+		</Metadata>
+		<Metadata name="Document.ВыпускПродукции.Form.ФормаДокумента" id="b31bfb58-18ba-5e39-acf8-ddaa49a3db80" configVersion="d0256d4f6acef60d1a4bfae7410c0d5af32b35d5"/>
+		<Metadata name="Document.ВыпускПродукции.Form.ФормаДокумента.Form" id="b31bfb58-18ba-5e39-acf8-ddaa49a3db80.0" configVersion="56b66be8ab98b14187d0ebd67935734035abfdea"/>
+		<Metadata name="Document.ВыпускПродукции.ObjectModule" id="963cc187-95b4-5a8b-9d8d-d068ed2022e1.0" configVersion="e4c5878b3a5f31c2f7400850def9a48599b5ce4b"/>
+		<Metadata name="Document.ЗаказНаПроизводство" id="789501e4-1014-5a07-bec7-fb771c6035f1" configVersion="5fad9c69b0454381d03fa1ec6fcd33803ff6ed56">
+			<Metadata name="Document.ЗаказНаПроизводство.Attribute.Цех" id="28956902-1c09-511b-9435-f5b16785f3b5"/>
+			<Metadata name="Document.ЗаказНаПроизводство.TabularSection.Продукция.Attribute.Номенклатура" id="5af3db43-a881-5cb4-abb9-6486e66d6669"/>
+			<Metadata name="Document.ЗаказНаПроизводство.TabularSection.Продукция" id="858798ee-3b85-54bd-82a9-6c477fb74633"/>
+			<Metadata name="Document.ЗаказНаПроизводство.Attribute.Комментарий" id="8f5692b0-8a36-536b-984d-4b93a43531a1"/>
+			<Metadata name="Document.ЗаказНаПроизводство.TabularSection.Продукция.Attribute.Количество" id="c3b3b9ac-4c2e-526b-859b-b08601dc158e"/>
+			<Metadata name="Document.ЗаказНаПроизводство.Attribute.ДатаВыпуска" id="e593fce7-ce3c-5a27-8b85-aa3ca9501d7a"/>
+		</Metadata>
+		<Metadata name="Document.ЗаказНаПроизводство.Form.ФормаДокумента" id="4f6ad6b6-e57f-52bc-b5ef-a56ee693ba07" configVersion="176dd8b719d1f8be6680476f49e45877f508f77a"/>
+		<Metadata name="Document.ЗаказНаПроизводство.Form.ФормаДокумента.Form" id="4f6ad6b6-e57f-52bc-b5ef-a56ee693ba07.0" configVersion="c23591e94f5c3f6c709ee684b5643a74095ca0dc"/>
+		<Metadata name="Document.ЗаказНаПроизводство.ObjectModule" id="789501e4-1014-5a07-bec7-fb771c6035f1.0" configVersion="977eec4cdac30180862b0e519488aa0174c74bf2"/>
+		<Metadata name="Document.ПоступлениеМатериалов" id="45481529-183a-5865-abe2-0d20ff79bbc4" configVersion="c315dc893d725d046ee3c247e52ff92aeb11a87c">
+			<Metadata name="Document.ПоступлениеМатериалов.Attribute.Комментарий" id="1a128cb8-c676-54c4-88ac-e1aa0bfdfeef"/>
+			<Metadata name="Document.ПоступлениеМатериалов.TabularSection.Материалы.Attribute.Сумма" id="202f6701-8d5b-5be0-a64b-fe4e8732cf04"/>
+			<Metadata name="Document.ПоступлениеМатериалов.TabularSection.Материалы.Attribute.Количество" id="41057780-122c-51e9-81d2-452d90558d15"/>
+			<Metadata name="Document.ПоступлениеМатериалов.TabularSection.Материалы.Attribute.Номенклатура" id="4e6b9e78-f395-5b33-a95a-095a2bf70d5f"/>
+			<Metadata name="Document.ПоступлениеМатериалов.Attribute.Поставщик" id="66b73754-86b2-58e6-80ff-7f9f6a5b2a60"/>
+			<Metadata name="Document.ПоступлениеМатериалов.Attribute.СуммаДокумента" id="81ae10e4-2b99-5904-9b91-ab31f9002d2e"/>
+			<Metadata name="Document.ПоступлениеМатериалов.TabularSection.Материалы" id="93ce2827-13c4-59ba-b0a5-54bb3aafef27"/>
+			<Metadata name="Document.ПоступлениеМатериалов.Attribute.Склад" id="af77b3c4-22bf-5d08-a967-fb3c08ea7479"/>
+			<Metadata name="Document.ПоступлениеМатериалов.TabularSection.Материалы.Attribute.Цена" id="e59b0fab-1750-5a46-b2d4-e10e59fadac7"/>
+		</Metadata>
+		<Metadata name="Document.ПоступлениеМатериалов.Form.ФормаДокумента" id="be1a9baa-30cf-5e1d-8d69-e2c0cd8839cc" configVersion="15607485b62ea3fe7ae078db6c63e6c9684eb714"/>
+		<Metadata name="Document.ПоступлениеМатериалов.Form.ФормаДокумента.Form" id="be1a9baa-30cf-5e1d-8d69-e2c0cd8839cc.0" configVersion="ff20067e6738a1fa408b70f318840dc8d53a24a8"/>
+		<Metadata name="Document.ПоступлениеМатериалов.ObjectModule" id="45481529-183a-5865-abe2-0d20ff79bbc4.0" configVersion="6fae330b6f11a4a55db2eaa5bd72c0215b2edbd2"/>
+		<Metadata name="Document.ТребованиеНакладная" id="273ec18a-f39f-5b8a-abfd-8c2357a28c30" configVersion="b1bd69a10aebd77021149a3efae7a2846e861926">
+			<Metadata name="Document.ТребованиеНакладная.Attribute.Комментарий" id="4bdda8ee-8440-5940-8760-02343b42d0b8"/>
+			<Metadata name="Document.ТребованиеНакладная.Attribute.Цех" id="78c031be-8859-5005-8005-432ca3f12d6e"/>
+			<Metadata name="Document.ТребованиеНакладная.TabularSection.Материалы.Attribute.Количество" id="8a16934a-e24d-5782-90b9-744da8eb095a"/>
+			<Metadata name="Document.ТребованиеНакладная.TabularSection.Материалы" id="9aa3fe9f-9411-5815-8520-06054c3572dc"/>
+			<Metadata name="Document.ТребованиеНакладная.TabularSection.Материалы.Attribute.Номенклатура" id="c75b2e5b-e768-55d3-9b6f-6510c6bc2fd0"/>
+			<Metadata name="Document.ТребованиеНакладная.Attribute.Склад" id="d4b6d534-28e2-5700-9df6-c2d95763a9b2"/>
+		</Metadata>
+		<Metadata name="Document.ТребованиеНакладная.ObjectModule" id="273ec18a-f39f-5b8a-abfd-8c2357a28c30.0" configVersion="e7d2b3469c1f1f6e56f37e4771bd4a49a7c012c5"/>
+		<Metadata name="Enum.ВидыНоменклатуры" id="6b36c2c9-0b8b-55a6-8cd4-df1f97846e4f" configVersion="8366ece305d84aeddd44f13423b81ca7fa3b9108">
+			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Материал" id="210725eb-5f3c-57df-8c21-92b72a5c14c0"/>
+			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Продукция" id="2b7a965f-0763-578d-a4cb-a986b2bc43ae"/>
+			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Полуфабрикат" id="8d9832a0-2fc4-504c-bb36-f14e1d940f1d"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="392cee1a-7a47-459e-b481-a8b59d050f47" configVersion="6db929c76eb1e5ecdd1fd2aa3dab3f437e36ec25"/>
+		<Metadata name="Report.ВыполнениеЗаказов" id="5aa24613-0167-544c-b573-d8439c60854f" configVersion="eeb05d7e3a8d7293bb6dba7617a037ba6bddbda5"/>
+		<Metadata name="Report.ВыполнениеЗаказов.Template.ОсновнаяСхемаКомпоновкиДанных" id="3506460b-4b7e-5adf-8b2d-9a25e029d53f" configVersion="c2756a069e1eeea3c9d65ef40f78ea5a2b3cc31b"/>
+		<Metadata name="Report.ВыполнениеЗаказов.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="3506460b-4b7e-5adf-8b2d-9a25e029d53f.0" configVersion="fa9c7545dec3759bb8fb992bd539db7132509873"/>
+		<Metadata name="Report.СебестоимостьВыпуска" id="4fd6d103-99a8-531c-a848-5923c24b22d0" configVersion="a16be678fbfe51b28860a8745f2c09d6f1994e00"/>
+		<Metadata name="Report.СебестоимостьВыпуска.Template.ОсновнаяСхемаКомпоновкиДанных" id="81f51f00-acf5-54bc-9e4d-a64622eb9b85" configVersion="b3dd82ac4ecd7d672b2461dfbf49ac5f73989520"/>
+		<Metadata name="Report.СебестоимостьВыпуска.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="81f51f00-acf5-54bc-9e4d-a64622eb9b85.0" configVersion="37b8a68ed9ba10289598572baf09e4cf8e64078f"/>
+		<Metadata name="Role.Кладовщик" id="213934ca-cab3-5295-bfef-cbf65080e266" configVersion="1b4a43caafef591fe10a7064123534f511116221"/>
+		<Metadata name="Role.Кладовщик.Rights" id="213934ca-cab3-5295-bfef-cbf65080e266.0" configVersion="ec2498f13a037bcba58ee2821f166c1d487364df"/>
+		<Metadata name="Role.МастерЦеха" id="60ec13d9-b60a-5c0b-b718-a7f93461e9e2" configVersion="1fb885ab96b2f7f874c5423ab5f22db60799204f"/>
+		<Metadata name="Role.МастерЦеха.Rights" id="60ec13d9-b60a-5c0b-b718-a7f93461e9e2.0" configVersion="2184ce2b017cb041c5896eb7c71a27ea41ffc85e"/>
+		<Metadata name="Role.ПолныеПрава" id="970ca770-7962-52f1-a7cd-3b40d666e051" configVersion="07021ca02468071b1237f7daf020f3098e87b873"/>
+		<Metadata name="Role.ПолныеПрава.Rights" id="970ca770-7962-52f1-a7cd-3b40d666e051.0" configVersion="8c23643105b471136d23b3fe221a31ac85e832f8"/>
+		<Metadata name="Subsystem.Производство" id="9fb6c5eb-b60f-570e-9124-cbc3c8002cdb" configVersion="742d928d43f444e647e6aa5b619b2d95d6d46fdc"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

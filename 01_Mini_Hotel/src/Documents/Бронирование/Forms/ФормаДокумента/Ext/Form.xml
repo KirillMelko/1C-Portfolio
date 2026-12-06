@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.22">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="7">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="8"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Гость" id="9">
+			<DataPath>Объект.Гость</DataPath>
+			<ContextMenu name="ГостьКонтекстноеМеню" id="10"/>
+			<ExtendedTooltip name="ГостьРасширеннаяПодсказка" id="11"/>
+		</InputField>
+		<InputField name="НомерКомнаты" id="12">
+			<DataPath>Объект.НомерКомнаты</DataPath>
+			<ContextMenu name="НомерКомнатыКонтекстноеМеню" id="13"/>
+			<ExtendedTooltip name="НомерКомнатыРасширеннаяПодсказка" id="14"/>
+			<Events>
+				<Event name="OnChange">ПараметрыРасчетаПриИзменении</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="ГруппаДаты" id="21">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДатыРасширеннаяПодсказка" id="22"/>
+			<ChildItems>
+				<InputField name="ДатаЗаезда" id="15">
+					<DataPath>Объект.ДатаЗаезда</DataPath>
+					<ContextMenu name="ДатаЗаездаКонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="ДатаЗаездаРасширеннаяПодсказка" id="17"/>
+					<Events>
+						<Event name="OnChange">ПараметрыРасчетаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ДатаВыезда" id="18">
+					<DataPath>Объект.ДатаВыезда</DataPath>
+					<ContextMenu name="ДатаВыездаКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="ДатаВыездаРасширеннаяПодсказка" id="20"/>
+					<Events>
+						<Event name="OnChange">ПараметрыРасчетаПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="КоличествоГостей" id="23">
+			<DataPath>Объект.КоличествоГостей</DataPath>
+			<ContextMenu name="КоличествоГостейКонтекстноеМеню" id="24"/>
+			<ExtendedTooltip name="КоличествоГостейРасширеннаяПодсказка" id="25"/>
+		</InputField>
+		<UsualGroup name="ГруппаСумма" id="31">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаСуммаРасширеннаяПодсказка" id="32"/>
+			<ChildItems>
+				<InputField name="Сумма" id="26">
+					<DataPath>Объект.Сумма</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="СуммаКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="СуммаРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<Button name="РассчитатьСумму" id="29">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.РассчитатьСумму</CommandName>
+					<ExtendedTooltip name="РассчитатьСуммуРасширеннаяПодсказка" id="30"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.Бронирование</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ЕстьВыезд" id="2">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="РассчитатьСумму" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассчитать сумму</v8:content>
+				</v8:item>
+			</Title>
+			<Action>РассчитатьСумму</Action>
+		</Command>
+	</Commands>
+</Form>

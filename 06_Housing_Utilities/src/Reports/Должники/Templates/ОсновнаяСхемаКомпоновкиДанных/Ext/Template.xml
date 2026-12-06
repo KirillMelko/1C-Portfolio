@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<dataSource><name>ИсточникДанных1</name><dataSourceType>Local</dataSourceType></dataSource>
+<dataSet xsi:type="DataSetQuery"><name>НаборДанных1</name>
+<field xsi:type="DataSetFieldField"><dataPath>Дом</dataPath><field>Дом</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Дом</v8:content></v8:item></title></field>
+<field xsi:type="DataSetFieldField"><dataPath>ЛицевойСчет</dataPath><field>ЛицевойСчет</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Лицевой счёт</v8:content></v8:item></title></field>
+<field xsi:type="DataSetFieldField"><dataPath>ДолгС</dataPath><field>ДолгС</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Просрочка с</v8:content></v8:item></title><appearance><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>Формат</dcscor:parameter><dcscor:value xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>ДФ='ММММ гггг'</v8:content></v8:item></dcscor:value></dcscor:item></appearance></field>
+<field xsi:type="DataSetFieldField"><dataPath>МесяцевПросрочки</dataPath><field>МесяцевПросрочки</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Месяцев просрочки</v8:content></v8:item></title></field>
+<field xsi:type="DataSetFieldField"><dataPath>ПросроченныйДолг</dataPath><field>ПросроченныйДолг</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Просроченный долг</v8:content></v8:item></title><appearance><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>Формат</dcscor:parameter><dcscor:value xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>ЧДЦ=2</v8:content></v8:item></dcscor:value></dcscor:item></appearance></field>
+<field xsi:type="DataSetFieldField"><dataPath>Пени</dataPath><field>Пени</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Пени</v8:content></v8:item></title><appearance><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>Формат</dcscor:parameter><dcscor:value xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>ЧДЦ=2</v8:content></v8:item></dcscor:value></dcscor:item></appearance></field>
+<field xsi:type="DataSetFieldField"><dataPath>ВсегоКОплате</dataPath><field>ВсегоКОплате</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Всего к оплате</v8:content></v8:item></title><appearance><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>Формат</dcscor:parameter><dcscor:value xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>ЧДЦ=2</v8:content></v8:item></dcscor:value></dcscor:item></appearance></field>
+<dataSource>ИсточникДанных1</dataSource><query>ВЫБРАТЬ
+	Обороты.ЛицевойСчет КАК ЛицевойСчет,
+	Обороты.ПериодНачисления КАК Период,
+	СУММА(Обороты.СуммаПриход) КАК Начислено
+ПОМЕСТИТЬ ВТ_Начисления
+ИЗ
+	РегистрНакопления.Взаиморасчеты.Обороты(, &amp;КонецПериода, , Услуга &lt;&gt; &amp;УслугаПени) КАК Обороты
+ГДЕ
+	Обороты.СуммаПриход &lt;&gt; 0
+
+СГРУППИРОВАТЬ ПО
+	Обороты.ЛицевойСчет,
+	Обороты.ПериодНачисления
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Обороты.ЛицевойСчет КАК ЛицевойСчет,
+	СУММА(ВЫБОР
+			КОГДА Обороты.Услуга = &amp;УслугаПени
+				ТОГДА 0
+			ИНАЧЕ Обороты.СуммаПриход
+		КОНЕЦ) КАК Начислено,
+	СУММА(ВЫБОР
+			КОГДА Обороты.Услуга = &amp;УслугаПени
+				ТОГДА Обороты.СуммаПриход
+			ИНАЧЕ 0
+		КОНЕЦ) КАК Пени,
+	СУММА(Обороты.СуммаРасход) КАК Оплачено
+ПОМЕСТИТЬ ВТ_Итоги
+ИЗ
+	РегистрНакопления.Взаиморасчеты.Обороты(, &amp;КонецПериода, , ) КАК Обороты
+
+СГРУППИРОВАТЬ ПО
+	Обороты.ЛицевойСчет
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Начисления.ЛицевойСчет КАК ЛицевойСчет,
+	Начисления.Период КАК Период,
+	Начисления.Начислено КАК Начислено,
+	СУММА(Ранее.Начислено) - ЕСТЬNULL(Итоги.Оплачено, 0) КАК НеоплаченоНарастающим
+ПОМЕСТИТЬ ВТ_Нарастающим
+ИЗ
+	ВТ_Начисления КАК Начисления
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_Начисления КАК Ранее
+		ПО Начисления.ЛицевойСчет = Ранее.ЛицевойСчет
+			И Начисления.Период &gt;= Ранее.Период
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Итоги КАК Итоги
+		ПО Начисления.ЛицевойСчет = Итоги.ЛицевойСчет
+ГДЕ
+	ДОБАВИТЬКДАТЕ(ДОБАВИТЬКДАТЕ(Начисления.Период, МЕСЯЦ, 1), ДЕНЬ, 10) &lt;= &amp;КонецПериода
+
+СГРУППИРОВАТЬ ПО
+	Начисления.ЛицевойСчет,
+	Начисления.Период,
+	Начисления.Начислено,
+	Итоги.Оплачено
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Нарастающим.ЛицевойСчет КАК ЛицевойСчет,
+	Нарастающим.Период КАК Период,
+	ВЫБОР
+		КОГДА Нарастающим.НеоплаченоНарастающим &lt; Нарастающим.Начислено
+			ТОГДА Нарастающим.НеоплаченоНарастающим
+		ИНАЧЕ Нарастающим.Начислено
+	КОНЕЦ КАК Неоплачено
+ПОМЕСТИТЬ ВТ_Просрочено
+ИЗ
+	ВТ_Нарастающим КАК Нарастающим
+ГДЕ
+	Нарастающим.НеоплаченоНарастающим &gt; 0
+	И Нарастающим.Начислено &gt; 0
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Просрочено.ЛицевойСчет.Дом КАК Дом,
+	Просрочено.ЛицевойСчет КАК ЛицевойСчет,
+	МИНИМУМ(Просрочено.Период) КАК ДолгС,
+	КОЛИЧЕСТВО(Просрочено.Период) КАК МесяцевПросрочки,
+	СУММА(Просрочено.Неоплачено) КАК ПросроченныйДолг,
+	МАКСИМУМ(ВЫБОР
+			КОГДА Итоги.Оплачено &lt;= Итоги.Начислено
+				ТОГДА Итоги.Пени
+			КОГДА Итоги.Пени &gt; Итоги.Оплачено - Итоги.Начислено
+				ТОГДА Итоги.Пени - (Итоги.Оплачено - Итоги.Начислено)
+			ИНАЧЕ 0
+		КОНЕЦ) КАК Пени,
+	МАКСИМУМ(Итоги.Начислено + Итоги.Пени - Итоги.Оплачено) КАК ВсегоКОплате
+ИЗ
+	ВТ_Просрочено КАК Просрочено
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_Итоги КАК Итоги
+		ПО Просрочено.ЛицевойСчет = Итоги.ЛицевойСчет
+
+СГРУППИРОВАТЬ ПО
+	Просрочено.ЛицевойСчет.Дом,
+	Просрочено.ЛицевойСчет
+
+ИМЕЮЩИЕ
+	КОЛИЧЕСТВО(Просрочено.Период) &gt;= &amp;КоличествоМесяцев</query></dataSet>
+<totalField><dataPath>ПросроченныйДолг</dataPath><expression>Сумма(ПросроченныйДолг)</expression></totalField>
+<totalField><dataPath>Пени</dataPath><expression>Сумма(Пени)</expression></totalField>
+<totalField><dataPath>ВсегоКОплате</dataPath><expression>Сумма(ВсегоКОплате)</expression></totalField>
+<totalField><dataPath>МесяцевПросрочки</dataPath><expression>Максимум(МесяцевПросрочки)</expression></totalField>
+<parameter><name>ДатаОтчета</name><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Долг на дату</v8:content></v8:item></title><valueType><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></valueType><value xsi:type="xs:dateTime">0001-01-01T00:00:00</value><useRestriction>false</useRestriction></parameter>
+<parameter><name>КоличествоМесяцев</name><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Месяцев просрочки, не менее</v8:content></v8:item></title><valueType><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>3</v8:Digits><v8:FractionDigits>0</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></valueType><value xsi:type="xs:decimal">1</value><useRestriction>false</useRestriction></parameter>
+<parameter><name>КонецПериода</name><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Конец периода</v8:content></v8:item></title><valueType><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>DateTime</v8:DateFractions></v8:DateQualifiers></valueType><value xsi:type="xs:dateTime">0001-01-01T00:00:00</value><useRestriction>true</useRestriction><expression>ВЫБОР КОГДА &amp;ДатаОтчета = ДАТАВРЕМЯ(1, 1, 1) ТОГДА КонецПериода(ТекущаяДата(), "День") ИНАЧЕ КонецПериода(&amp;ДатаОтчета, "День") КОНЕЦ</expression></parameter>
+<parameter><name>УслугаПени</name><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Услуга пени</v8:content></v8:item></title><valueType><v8:Type xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d5p1:CatalogRef.Услуги</v8:Type></valueType><value xsi:nil="true"/><useRestriction>true</useRestriction></parameter>
+<settingsVariant><dcsset:name>Основной</dcsset:name><dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation><dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows"><dcsset:selection><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>МесяцевПросрочки</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>ПросроченныйДолг</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Пени</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>ВсегоКОплате</dcsset:field></dcsset:item></dcsset:selection><dcsset:dataParameters><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>ДатаОтчета</dcscor:parameter><dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value><dcsset:userSettingID>b3a1c0de-6f06-4c1a-9a01-000000000002</dcsset:userSettingID></dcscor:item><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>КоличествоМесяцев</dcscor:parameter><dcscor:value xsi:type="xs:decimal">1</dcscor:value><dcsset:userSettingID>b3a1c0de-6f06-4c1a-9a01-000000000003</dcsset:userSettingID></dcscor:item><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>УслугаПени</dcscor:parameter><dcscor:value xsi:nil="true"/></dcscor:item></dcsset:dataParameters><dcsset:item xsi:type="dcsset:StructureItemGroup"><dcsset:groupItems><dcsset:item xsi:type="dcsset:GroupItemField"><dcsset:field>Дом</dcsset:field><dcsset:groupType>Items</dcsset:groupType><dcsset:periodAdditionType>None</dcsset:periodAdditionType><dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin><dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd></dcsset:item></dcsset:groupItems><dcsset:order><dcsset:item xsi:type="dcsset:OrderItemAuto"/></dcsset:order><dcsset:selection><dcsset:item xsi:type="dcsset:SelectedItemAuto"/></dcsset:selection><dcsset:item xsi:type="dcsset:StructureItemGroup"><dcsset:groupItems><dcsset:item xsi:type="dcsset:GroupItemField"><dcsset:field>ЛицевойСчет</dcsset:field><dcsset:groupType>Items</dcsset:groupType><dcsset:periodAdditionType>None</dcsset:periodAdditionType><dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin><dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd></dcsset:item><dcsset:item xsi:type="dcsset:GroupItemField"><dcsset:field>ДолгС</dcsset:field><dcsset:groupType>Items</dcsset:groupType><dcsset:periodAdditionType>None</dcsset:periodAdditionType><dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin><dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd></dcsset:item></dcsset:groupItems><dcsset:order><dcsset:item xsi:type="dcsset:OrderItemAuto"/></dcsset:order><dcsset:selection><dcsset:item xsi:type="dcsset:SelectedItemAuto"/></dcsset:selection></dcsset:item></dcsset:item></dcsset:settings></settingsVariant>
+</DataCompositionSchema>

@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.22">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="7">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="8"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Бронирование" id="9">
+			<DataPath>Объект.Бронирование</DataPath>
+			<ContextMenu name="БронированиеКонтекстноеМеню" id="10"/>
+			<ExtendedTooltip name="БронированиеРасширеннаяПодсказка" id="11"/>
+			<Events>
+				<Event name="OnChange">БронированиеПриИзменении</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="ГруппаБронь" id="18">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаБроньРасширеннаяПодсказка" id="19"/>
+			<ChildItems>
+				<InputField name="Гость" id="12">
+					<DataPath>Объект.Гость</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ГостьКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="ГостьРасширеннаяПодсказка" id="14"/>
+				</InputField>
+				<InputField name="НомерКомнаты" id="15">
+					<DataPath>Объект.НомерКомнаты</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="НомерКомнатыКонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="НомерКомнатыРасширеннаяПодсказка" id="17"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДаты" id="29">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДатыРасширеннаяПодсказка" id="30"/>
+			<ChildItems>
+				<InputField name="ДатаЗаезда" id="20">
+					<DataPath>Объект.ДатаЗаезда</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ДатаЗаездаКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ДатаЗаездаРасширеннаяПодсказка" id="22"/>
+				</InputField>
+				<InputField name="ДатаВыездаПлан" id="23">
+					<DataPath>Объект.ДатаВыездаПлан</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ДатаВыездаПланКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ДатаВыездаПланРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<InputField name="ДатаВыездаФакт" id="26">
+					<DataPath>Объект.ДатаВыездаФакт</DataPath>
+					<ContextMenu name="ДатаВыездаФактКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ДатаВыездаФактРасширеннаяПодсказка" id="28"/>
+					<Events>
+						<Event name="OnChange">ДатаВыездаФактПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="СуммаПроживания" id="31">
+			<DataPath>Объект.СуммаПроживания</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<ContextMenu name="СуммаПроживанияКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="СуммаПроживанияРасширеннаяПодсказка" id="33"/>
+		</InputField>
+		<Table name="ДопУслуги" id="49">
+			<DataPath>Объект.ДопУслуги</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ДопУслугиКонтекстноеМеню" id="50"/>
+			<AutoCommandBar name="ДопУслугиКоманднаяПанель" id="51"/>
+			<ExtendedTooltip name="ДопУслугиРасширеннаяПодсказка" id="52"/>
+			<SearchStringAddition name="ДопУслугиСтрокаПоиска" id="65">
+				<AdditionSource>
+					<Item>ДопУслуги</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ДопУслугиСтрокаПоискаКонтекстноеМеню" id="66"/>
+				<ExtendedTooltip name="ДопУслугиСтрокаПоискаРасширеннаяПодсказка" id="67"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ДопУслугиСостояниеПросмотра" id="68">
+				<AdditionSource>
+					<Item>ДопУслуги</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ДопУслугиСостояниеПросмотраКонтекстноеМеню" id="69"/>
+				<ExtendedTooltip name="ДопУслугиСостояниеПросмотраРасширеннаяПодсказка" id="70"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ДопУслугиУправлениеПоиском" id="71">
+				<AdditionSource>
+					<Item>ДопУслуги</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ДопУслугиУправлениеПоискомКонтекстноеМеню" id="72"/>
+				<ExtendedTooltip name="ДопУслугиУправлениеПоискомРасширеннаяПодсказка" id="73"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="AfterDeleteRow">ДопУслугиПослеУдаления</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="ДопУслугиНомерСтроки" id="34">
+					<DataPath>Объект.ДопУслуги.LineNumber</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>N</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДопУслугиНомерСтрокиКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ДопУслугиНомерСтрокиРасширеннаяПодсказка" id="36"/>
+				</InputField>
+				<InputField name="ДопУслугиУслуга" id="37">
+					<DataPath>Объект.ДопУслуги.Услуга</DataPath>
+					<ContextMenu name="ДопУслугиУслугаКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="ДопУслугиУслугаРасширеннаяПодсказка" id="39"/>
+					<Events>
+						<Event name="OnChange">ДопУслугиУслугаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ДопУслугиКоличество" id="40">
+					<DataPath>Объект.ДопУслуги.Количество</DataPath>
+					<ContextMenu name="ДопУслугиКоличествоКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="ДопУслугиКоличествоРасширеннаяПодсказка" id="42"/>
+					<Events>
+						<Event name="OnChange">ДопУслугиКоличествоПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ДопУслугиЦена" id="43">
+					<DataPath>Объект.ДопУслуги.Цена</DataPath>
+					<ContextMenu name="ДопУслугиЦенаКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ДопУслугиЦенаРасширеннаяПодсказка" id="45"/>
+					<Events>
+						<Event name="OnChange">ДопУслугиЦенаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ДопУслугиСумма" id="46">
+					<DataPath>Объект.ДопУслуги.Сумма</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ДопУслугиСуммаКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="ДопУслугиСуммаРасширеннаяПодсказка" id="48"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="СуммаУслуг" id="53">
+			<DataPath>Объект.СуммаУслуг</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<ContextMenu name="СуммаУслугКонтекстноеМеню" id="54"/>
+			<ExtendedTooltip name="СуммаУслугРасширеннаяПодсказка" id="55"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.Выезд</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>
